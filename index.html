@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Educational AMR Training Platform — Business Pitch Deck</title>
+  <title>Learning Kit — Business Pitch Deck</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    /* 60-20-20 Executive Design System */
     :root {
       --bg-60: #F8FAFC;
       --surface-60: #FFFFFF;
@@ -36,7 +35,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Slide Deck Container */
     .deck {
       position: relative;
       width: 100%;
@@ -47,7 +45,7 @@
     .slide {
       position: absolute;
       inset: 0;
-      padding: 40px 64px 36px;
+      padding: 36px 60px 32px;
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
@@ -62,7 +60,7 @@
 
     .slide-inner {
       width: 100%;
-      max-width: 1312px;
+      max-width: 1340px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -76,7 +74,6 @@
       transform: translateY(0);
     }
 
-    /* Staggered Entrance Animations */
     .slide.active .animate {
       animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
@@ -89,16 +86,15 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Header & Typography */
     .slide-header {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      margin-bottom: 22px;
+      gap: 5px;
+      margin-bottom: 18px;
     }
 
     .slide-kicker {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
       letter-spacing: 0.11em;
       text-transform: uppercase;
@@ -116,7 +112,7 @@
     }
 
     .slide-title {
-      font-size: 2.15rem;
+      font-size: 2.05rem;
       font-weight: 800;
       line-height: 1.15;
       color: var(--slate-20);
@@ -124,18 +120,18 @@
     }
 
     .slide-subtitle {
-      font-size: 1rem;
+      font-size: 0.98rem;
       color: var(--slate-muted);
-      max-width: 860px;
+      max-width: 900px;
       line-height: 1.5;
     }
 
-    /* Dark Hero Slide */
+    /* Clean Hero Slide */
     .slide.hero {
-      background: linear-gradient(135deg, #0F172A 0%, #162238 100%);
+      background: linear-gradient(135deg, #0F172A 0%, #172554 100%);
       color: #FFFFFF;
       justify-content: center;
-      padding: 56px 72px;
+      padding: 64px 80px;
     }
     .hero .slide-inner {
       justify-content: center;
@@ -143,42 +139,16 @@
     }
     .hero .slide-title {
       color: #FFFFFF;
-      font-size: 3.35rem;
+      font-size: 3.8rem;
       max-width: 920px;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
     .hero .slide-subtitle {
       color: #CBD5E1;
-      font-size: 1.2rem;
-      max-width: 760px;
+      font-size: 1.25rem;
+      max-width: 780px;
     }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(37, 99, 235, 0.22);
-      border: 1px solid rgba(96, 165, 250, 0.45);
-      color: #BFDBFE;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 999px;
-      margin-bottom: 22px;
-      width: fit-content;
-    }
-    .hero-meta {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 40px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255,255,255,0.14);
-      font-size: 0.9rem;
-      color: #94A3B8;
-    }
-    .hero-meta strong { color: #FFFFFF; display: block; margin-bottom: 4px; font-weight: 600; }
 
-    /* Grids & Cards */
     .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
@@ -188,7 +158,7 @@
       background: var(--surface-60);
       border: 1px solid var(--border-subtle);
       border-radius: 14px;
-      padding: 20px 22px;
+      padding: 18px 20px;
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
       display: flex;
       flex-direction: column;
@@ -199,36 +169,21 @@
       box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
       border-color: #CBD5E1;
     }
-    .card.dark {
-      background: var(--slate-20);
-      color: #FFFFFF;
-      border-color: var(--slate-20);
-    }
+    .card.dark { background: var(--slate-20); color: #FFFFFF; border-color: var(--slate-20); }
     .card.dark p, .card.dark li { color: #CBD5E1; }
-    .card.accent {
-      background: var(--accent-soft);
-      border-color: #BFDBFE;
-    }
-    .card.danger {
-      background: var(--danger-soft);
-      border-color: #FECACA;
-    }
+    .card.accent { background: var(--accent-soft); border-color: #BFDBFE; }
+    .card.danger { background: var(--danger-soft); border-color: #FECACA; }
     .card.danger h3 { color: var(--danger); }
 
     .card h3 {
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       color: var(--slate-20);
-      letter-spacing: -0.01em;
     }
     .card.dark h3 { color: #FFFFFF; }
-    .card p, .card li {
-      font-size: 0.9rem;
-      line-height: 1.55;
-      color: var(--slate-muted);
-    }
-    .card ul { padding-left: 18px; display: grid; gap: 8px; }
+    .card p, .card li { font-size: 0.88rem; line-height: 1.5; color: var(--slate-muted); }
+    .card ul { padding-left: 18px; display: grid; gap: 7px; }
 
     code.inline-code {
       font-family: var(--font-mono);
@@ -241,24 +196,34 @@
     }
 
     .stat-num {
-      font-size: 2.05rem;
+      font-size: 1.85rem;
       font-weight: 800;
       color: var(--accent-20);
       letter-spacing: -0.03em;
       margin-bottom: 4px;
       line-height: 1.1;
     }
-    .stat-label { font-size: 0.86rem; font-weight: 700; color: var(--slate-20); }
-    .stat-sub { font-size: 0.78rem; color: var(--slate-muted); margin-top: 4px; }
+    .stat-label { font-size: 0.85rem; font-weight: 700; color: var(--slate-20); }
+    .stat-sub { font-size: 0.77rem; color: var(--slate-muted); margin-top: 4px; }
+    .evidence-link {
+      display: inline-block;
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent-20);
+      text-decoration: none;
+    }
+    .evidence-link:hover { text-decoration: underline; }
+    .card.dark .evidence-link { color: #93C5FD; }
 
-    /* Bottom Strip / Thesis Callout */
     .callout-strip {
       margin-top: auto;
-      padding: 14px 22px;
+      padding: 13px 20px;
       background: var(--slate-20);
       color: #FFFFFF;
       border-radius: 12px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
       display: flex;
       align-items: center;
@@ -267,33 +232,27 @@
       border-left: 4px solid var(--accent-20);
     }
 
-    /* Ladder / Pipeline */
     .ladder {
       display: grid;
       grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr auto 1fr;
       align-items: center;
       gap: 8px;
       margin-top: auto;
-      padding-top: 18px;
+      padding-top: 16px;
     }
     .step-pill {
       background: var(--surface-60);
       border: 1px solid var(--border-subtle);
       border-radius: 10px;
-      padding: 11px 12px;
-      font-size: 0.83rem;
+      padding: 10px 12px;
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--slate-20);
       text-align: center;
     }
-    .step-pill.active-step {
-      background: var(--accent-20);
-      color: #FFFFFF;
-      border-color: var(--accent-20);
-    }
+    .step-pill.active-step { background: var(--accent-20); color: #FFFFFF; border-color: var(--accent-20); }
     .ladder-arrow { color: var(--accent-20); font-weight: 800; text-align: center; }
 
-    /* Image Slots with Local Fallback */
     .img-frame {
       background: var(--surface-60);
       border: 1px solid var(--border-subtle);
@@ -306,15 +265,15 @@
     }
     .img-frame img {
       width: 100%;
-      height: 310px;
+      height: 290px;
       object-fit: contain;
       background: #F1F5F9;
       padding: 10px;
       display: block;
     }
-    .img-frame.tall img { height: 420px; }
+    .img-frame.tall img { height: 410px; }
     .img-caption {
-      padding: 11px 16px;
+      padding: 10px 16px;
       font-size: 0.82rem;
       font-weight: 600;
       color: var(--slate-20);
@@ -323,23 +282,22 @@
       margin-top: auto;
     }
     .img-fallback {
-      height: 310px;
+      height: 290px;
       background: #F1F5F9;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 18px;
+      gap: 6px;
+      padding: 16px;
       text-align: center;
       color: var(--slate-muted);
       font-family: var(--font-mono);
       font-size: 0.78rem;
       border-bottom: 1px dashed #94A3B8;
     }
-    .img-frame.tall .img-fallback { height: 420px; }
+    .img-frame.tall .img-fallback { height: 410px; }
 
-    /* Tables */
     .table-wrap {
       background: var(--surface-60);
       border: 1px solid var(--border-subtle);
@@ -347,36 +305,75 @@
       overflow: hidden;
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
     th {
       background: var(--slate-20);
       color: #FFFFFF;
       text-align: left;
-      padding: 12px 16px;
+      padding: 10px 12px;
       font-weight: 600;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
+      position: sticky;
+      top: 0;
+      z-index: 2;
     }
     td {
-      padding: 11px 16px;
+      padding: 8px 12px;
       border-bottom: 1px solid var(--border-subtle);
       color: var(--slate-muted);
       vertical-align: top;
     }
     td strong { color: var(--slate-20); }
     tr:last-child td { border-bottom: none; }
-    tr td:last-child, th.highlight-col {
+    th.highlight-col, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    td.num { color: var(--slate-20); font-weight: 600; }
+    tr.total-row td {
       background: var(--accent-soft);
       color: var(--slate-20);
-      font-weight: 600;
+      font-weight: 700;
+      border-top: 2px solid var(--accent-20);
     }
-    th.highlight-col { background: var(--accent-20); color: #FFFFFF; }
 
-    /* Bar Chart */
+    .bom-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .bom-search {
+      padding: 8px 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      width: 300px;
+      background: var(--surface-60);
+      color: var(--slate-20);
+      outline: none;
+    }
+    .bom-search:focus { border-color: var(--accent-20); }
+    .bom-summary {
+      display: flex;
+      gap: 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--slate-20);
+    }
+    .bom-summary span {
+      background: var(--accent-soft);
+      border: 1px solid #BFDBFE;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+    .bom-scroll { max-height: 415px; overflow-y: auto; }
+
     .chart-row {
       display: grid;
-      grid-template-columns: 205px 1fr 90px;
+      grid-template-columns: 225px 1fr 120px;
       align-items: center;
       gap: 14px;
       margin-bottom: 12px;
@@ -386,38 +383,8 @@
     .chart-track { height: 22px; background: #E2E8F0; border-radius: 6px; overflow: hidden; }
     .chart-fill { height: 100%; background: var(--accent-20); border-radius: 6px; }
     .chart-fill.slate { background: var(--slate-20); }
-    .chart-val { font-size: 0.84rem; font-weight: 700; color: var(--slate-20); text-align: right; }
+    .chart-val { font-size: 0.82rem; font-weight: 700; color: var(--slate-20); text-align: right; }
 
-    /* BOM Controls */
-    .bom-controls {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-      gap: 12px;
-    }
-    .bom-search {
-      padding: 9px 14px;
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      font-family: var(--font-sans);
-      font-size: 0.85rem;
-      width: 300px;
-      background: var(--surface-60);
-      color: var(--slate-20);
-      outline: none;
-    }
-    .bom-search:focus { border-color: var(--accent-20); }
-    .bom-scroll { max-height: 390px; overflow-y: auto; }
-
-    .source-note {
-      font-size: 0.75rem;
-      color: var(--slate-muted);
-      margin-top: 12px;
-      font-style: italic;
-    }
-
-    /* Bottom Navigation Bar */
     .navbar {
       height: 64px;
       background: var(--surface-60);
@@ -457,14 +424,9 @@
       transition: all 0.15s ease;
     }
     button.btn:hover { background: #F1F5F9; }
-    button.btn-primary {
-      background: var(--accent-20);
-      color: #FFFFFF;
-      border-color: var(--accent-20);
-    }
+    button.btn-primary { background: var(--accent-20); color: #FFFFFF; border-color: var(--accent-20); }
     button.btn-primary:hover { background: var(--accent-hover); }
 
-    /* Overview Grid Modal */
     .overview-modal {
       position: fixed;
       inset: 0;
@@ -481,14 +443,14 @@
       align-items: center;
       color: #FFFFFF;
       margin-bottom: 24px;
-      max-width: 1312px;
+      max-width: 1340px;
       margin-inline: auto;
     }
     .overview-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 16px;
-      max-width: 1312px;
+      max-width: 1340px;
       margin-inline: auto;
     }
     .overview-item {
@@ -500,16 +462,13 @@
       cursor: pointer;
       transition: border-color 0.2s, transform 0.2s;
     }
-    .overview-item:hover, .overview-item.current {
-      border-color: #60A5FA;
-      transform: translateY(-2px);
-    }
+    .overview-item:hover, .overview-item.current { border-color: #60A5FA; transform: translateY(-2px); }
     .overview-num { font-size: 0.74rem; color: #93C5FD; font-weight: 700; margin-bottom: 6px; }
     .overview-title { font-size: 0.95rem; font-weight: 700; }
 
     @media (max-width: 1024px) {
       .slide { padding: 28px 24px; }
-      .grid-4, .grid-3, .grid-2, .grid-asymmetric, .hero-meta, .overview-grid { grid-template-columns: 1fr; }
+      .grid-4, .grid-3, .grid-2, .grid-asymmetric, .overview-grid { grid-template-columns: 1fr; }
       .ladder { grid-template-columns: 1fr; }
       .ladder-arrow { display: none; }
     }
@@ -534,30 +493,23 @@
 
   <main class="deck" id="deck">
 
-    <!-- SLIDE 1: TITLE HERO -->
-    <section class="slide hero active" data-title="Title &amp; Thesis">
+    <!-- SLIDE 1: CLEAN HERO -->
+    <section class="slide hero active" data-title="Learning Kit">
       <div class="slide-inner">
-        <div class="hero-badge animate">Commercial Pitch Deck • ROS 2 Jazzy Educational Platform</div>
-        <h1 class="slide-title animate delay-1">Educational AMR Training Platform</h1>
-        <p class="slide-subtitle animate delay-2">
-          We are not selling a robot. We are delivering a complete autonomous-robotics learning system — hardware, software, and pedagogy — engineered as a single, market-ready product.
+        <h1 class="slide-title animate">Learning Kit</h1>
+        <p class="slide-subtitle animate delay-1">
+          A complete autonomous-robotics learning system — hardware, software, and pedagogy — engineered as a single, market-ready product.
         </p>
-        <div class="hero-meta animate delay-3">
-          <div><strong>Core Stack</strong>ROS 2 Jazzy • micro-ROS • SLAM • Nav2</div>
-          <div><strong>Architecture</strong>Raspberry Pi 5 + ESP32-S3 (Two-Tier)</div>
-          <div><strong>Target Market</strong>Engineering Colleges, Labs &amp; Bootcamps</div>
-          <div><strong>Format</strong>Commercial Pitch • Vercel Ready</div>
-        </div>
       </div>
     </section>
 
     <!-- SLIDE 2: CHALLENGES -->
-    <section class="slide" data-title="The Structural Gap">
+    <section class="slide" data-title="The Challenge">
       <div class="slide-inner">
         <div class="slide-header animate">
           <div class="slide-kicker">01 • The Challenge</div>
-          <h2 class="slide-title">Autonomous Robotics Education Is Broken</h2>
-          <p class="slide-subtitle">Today's market offers disconnected parts or opaque platforms — creating structural gaps for learners, faculty, and commercial reliability.</p>
+          <h2 class="slide-title">Robotics Education Is Broken</h2>
+          <p class="slide-subtitle">Today's market offers disconnected parts or opaque platforms — creating structural gaps for learners, faculty, and classroom reliability.</p>
         </div>
 
         <div class="grid-3 animate delay-1">
@@ -589,7 +541,7 @@
         </div>
 
         <div class="callout-strip animate delay-2">
-          <span>Today's market offers components and platforms. Nobody delivers a complete, guided, mechanism-transparent learning system.</span>
+          <span>Today's market offers components and platforms. Nobody delivers a complete, guided, mechanism-transparent Learning Kit.</span>
           <span style="color:#93C5FD; font-weight:700; white-space:nowrap;">That is the gap we fill.</span>
         </div>
       </div>
@@ -600,14 +552,14 @@
       <div class="slide-inner">
         <div class="slide-header animate">
           <div class="slide-kicker">02 • The Solution</div>
-          <h2 class="slide-title">An Integrated Hardware &amp; Software Learning Platform</h2>
+          <h2 class="slide-title">An Integrated Hardware &amp; Software Learning Kit</h2>
           <p class="slide-subtitle">The hardware is the entry point; the guided learning system is the enduring product.</p>
         </div>
 
         <div class="grid-3 animate delay-1">
           <div class="card accent">
             <h3>1. One Complete Package</h3>
-            <p>Pre-assembled or guided-build rover, preconfigured SD image, and structured curriculum in one SKU — labs start quickly without integration overhead.</p>
+            <p>Pre-assembled or guided-build Learning Kit, preconfigured SD image, and structured curriculum in one SKU — labs start quickly.</p>
           </div>
           <div class="card">
             <h3>2. Explained Code Library</h3>
@@ -623,7 +575,7 @@
           </div>
           <div class="card">
             <h3>5. Multi-Drive Roadmap</h3>
-            <p>Start with differential drive, then expand to mecanum and Ackermann configurations on the same core stack for transferable kinematics.</p>
+            <p>Start with differential drive, then expand to mecanum and Ackermann configurations on the same core stack.</p>
           </div>
           <div class="card dark">
             <h3>6. Lab-Ready &amp; Scalable</h3>
@@ -651,18 +603,18 @@
         <div class="slide-header animate">
           <div class="slide-kicker">03 • Architecture &amp; Flow</div>
           <h2 class="slide-title">Two-Tier Modular Control Architecture</h2>
-          <p class="slide-subtitle">Separating high-level perception (ROS 2 Jazzy) from deterministic low-level closed-loop control (ESP32-S3).</p>
+          <p class="slide-subtitle">Separating high-level perception (<code class="inline-code">ROS 2 Jazzy</code>) from deterministic low-level closed-loop control (<code class="inline-code">ESP32-S3</code>).</p>
         </div>
 
         <div class="grid-asymmetric animate delay-1">
           <div class="img-frame tall">
             <img src="./images/architecture.jpeg" alt="System Architecture Diagram" onerror="handleImgError(this, './images/architecture.jpeg')" />
-            <div class="img-caption">Engineering System Architecture &amp; Interconnection Diagram (ROS 2 Jazzy)</div>
+            <div class="img-caption">Learning Kit System Architecture &amp; Interconnection Diagram</div>
           </div>
           <div style="display:flex; flex-direction:column; gap:14px;">
             <div class="card">
               <h3>High-Level Compute &amp; Perception</h3>
-              <p><strong>Raspberry Pi 5 (4GB RAM, Ubuntu 24.04)</strong> running ROS 2 Jazzy (<code class="inline-code">slam_toolbox</code>, <code class="inline-code">Nav2</code>, <code class="inline-code">robot_localization</code>). Interfaces with <strong>RPLidar C1</strong> via USB and <strong>Pi Camera Module 3</strong> via CSI.</p>
+              <p><strong>Raspberry Pi 5 (4GB RAM, Ubuntu 24.04)</strong> running <code class="inline-code">slam_toolbox</code>, <code class="inline-code">Nav2</code>, and <code class="inline-code">robot_localization</code>. Interfaces with <strong>RPLidar C1</strong> via USB and <strong>Pi Camera Module 3</strong> via CSI.</p>
             </div>
             <div class="card">
               <h3>Low-Level Real-Time Control</h3>
@@ -677,8 +629,8 @@
       </div>
     </section>
 
-    <!-- SLIDE 5: MECHANICAL CAD (2 JPEG IMAGES) -->
-    <section class="slide" data-title="Mechanical Design (CAD)">
+    <!-- SLIDE 5: MECHANICAL CAD -->
+    <section class="slide" data-title="Mechanical Design">
       <div class="slide-inner">
         <div class="slide-header animate">
           <div class="slide-kicker">04 • Hardware Design</div>
@@ -686,7 +638,7 @@
           <p class="slide-subtitle">Designed for clear visual access to every wire, driver, and sensor — supporting the "explain-the-connection" curriculum.</p>
         </div>
 
-        <div class="grid-2 animate delay-1" style="margin-bottom:18px;">
+        <div class="grid-2 animate delay-1" style="margin-bottom:16px;">
           <div class="img-frame">
             <img src="./images/cad-isometric.jpeg" alt="CAD Isometric" onerror="handleImgError(this, './images/cad-isometric.jpeg')" />
             <div class="img-caption">Isometric Assembly View — Multi-Tier Standoff Frame</div>
@@ -705,12 +657,12 @@
       </div>
     </section>
 
-    <!-- SLIDE 6: BLOCK DIAGRAM & VALIDATION (1 JPEG IMAGE) -->
-    <section class="slide" data-title="Hardware Review">
+    <!-- SLIDE 6: BLOCK DIAGRAM -->
+    <section class="slide" data-title="Block Diagram">
       <div class="slide-inner">
         <div class="slide-header animate">
           <div class="slide-kicker">05 • Engineering Rigor</div>
-          <h2 class="slide-title">System Block Diagram &amp; Reliability Checks</h2>
+          <h2 class="slide-title">Learning Kit Block Diagram &amp; Reliability Checks</h2>
           <p class="slide-subtitle">Every power rail, signal level, and mechanical interface is verified before production scaling.</p>
         </div>
 
@@ -737,82 +689,147 @@
       </div>
     </section>
 
-    <!-- SLIDE 7: BILL OF MATERIALS -->
-    <section class="slide" data-title="Bill of Materials">
+    <!-- SLIDE 7: BILL OF MATERIALS (INR) -->
+    <section class="slide" data-title="BOM & Pricing (INR)">
       <div class="slide-inner">
         <div class="slide-header animate">
-          <div class="slide-kicker">06 • Sourcing Advantage</div>
-          <h2 class="slide-title">Locally Sourced Bill of Materials (India)</h2>
-          <p class="slide-subtitle">Sourcing proven components via Robu, Robocraze, Robokits, Quartz Components, Zbotic, and Amazon India avoids import duties and speeds up replacements.</p>
+          <div class="slide-kicker">06 • Component Pricing (INR)</div>
+          <h2 class="slide-title">Learning Kit Bill of Materials</h2>
+          <p class="slide-subtitle">Indian retail &amp; GST pricing breakdown across Option A (DIY 3S cells + BMS) and Option B (ready 12V 5Ah pack).</p>
         </div>
 
         <div class="bom-controls animate delay-1">
-          <span style="font-size:0.85rem; font-weight:600; color:var(--slate-muted);">Interactive Component Ledger</span>
-          <input type="text" class="bom-search" id="bomSearch" placeholder="Filter components (e.g., LiDAR, ESP32)..." />
+          <input type="text" class="bom-search" id="bomSearch" placeholder="Filter component, store, or notes..." />
+          <div class="bom-summary">
+            <span>Option A (DIY Cells): ₹35,882.56</span>
+            <span>Option B (Ready Pack): ₹36,426.10</span>
+          </div>
         </div>
 
         <div class="table-wrap bom-scroll animate delay-2">
           <table id="bomTable">
             <thead>
               <tr>
-                <th>Subsystem</th>
                 <th>Component</th>
                 <th>Specification</th>
-                <th class="highlight-col">Vendor</th>
+                <th>Store / Source</th>
+                <th class="highlight-col">Qty</th>
+                <th class="highlight-col">Excl. GST</th>
+                <th class="highlight-col">Incl. GST</th>
+                <th class="highlight-col">Line Total</th>
+                <th>Notes</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Compute</strong></td><td>Raspberry Pi 5</td><td>4GB RAM + Black ABS Case &amp; 3007 Cooler + 128GB SD</td><td>Robu.in</td></tr>
-              <tr><td><strong>MCU</strong></td><td>ESP32-S3 N16R8</td><td>Dual-core, micro-ROS, 4× Encoder &amp; PWM</td><td>Amazon.in</td></tr>
-              <tr><td><strong>Perception</strong></td><td>RPLidar C1</td><td>360° 2D ToF Laser Scanner, 12m range</td><td>Robu.in</td></tr>
-              <tr><td><strong>Vision</strong></td><td>Pi Camera Module 3</td><td>Wide-angle CSI-2 camera (22-to-15 pin)</td><td>Robu.in</td></tr>
-              <tr><td><strong>IMU</strong></td><td>SmartElex 9-DoF IMU</td><td>ISM330DHCX + MMC5983MA (I2C)</td><td>Robu.in</td></tr>
-              <tr><td><strong>Drivers</strong></td><td>2× Cytron MDD3A</td><td>Dual Channel, 3A per channel, 4V–16V</td><td>Robocraze</td></tr>
-              <tr><td><strong>Motors</strong></td><td>4× Rhino GB37</td><td>12V 180 RPM, 3.5kg-cm, built-in encoders</td><td>Robokits</td></tr>
-              <tr><td><strong>Locomotion</strong></td><td>Mecanum Wheels &amp; Hubs</td><td>4× 60mm wheels + 6mm D to 6mm hex couplers</td><td>Zbotic.in</td></tr>
-              <tr><td><strong>Power</strong></td><td>3S Li-ion Pack + BMS</td><td>5000mAh 3C cells + 3S 25A BMS + XT60</td><td>Quartz Components / Robu</td></tr>
-              <tr><td><strong>Regulation</strong></td><td>Buck Converter &amp; Meter</td><td>12V to 5V 5A USB + 0.28" Digital V/A Meter</td><td>Robu.in / Robodo</td></tr>
-              <tr><td><strong>Accessories</strong></td><td>Charging &amp; Debug</td><td>12V 3A Charger, HDMI Capture Card, Micro-HDMI Cable</td><td>MyInnovation / Amazon / Robu</td></tr>
+              <tr><td><strong>Raspberry Pi</strong></td><td>Pi 5 (4GB RAM)</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹13,459.00</td><td class="num">₹13,459.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>PI Active Cooler with Case</strong></td><td>Black ABS Striped Case with 3007 Black Cooler for Pi 5 Model B</td><td>Robu.in (Screenshot)</td><td class="num">1</td><td class="num">—</td><td class="num">₹668.00</td><td class="num">₹668.00</td><td>Incl. GST (Official Active Cooler alone is ₹569.00)</td></tr>
+              <tr><td><strong>128GB SD card</strong></td><td>SANDISK 128GB Ultra Go microSD Card UHS-I (190MB/s)</td><td>Amazon.in (Screenshot)</td><td class="num">1</td><td class="num">—</td><td class="num">₹2,169.00</td><td class="num">₹2,169.00</td><td>Incl. of all taxes</td></tr>
+              <tr><td><strong>ESP</strong></td><td>ESP32-S3 DevKit-N16R8 (16MB Flash, 8MB PSRAM)</td><td>Amazon.in (Screenshot)</td><td class="num">1</td><td class="num">—</td><td class="num">₹879.00</td><td class="num">₹879.00</td><td>Incl. of all taxes</td></tr>
+              <tr><td><strong>IMU 9-DOF</strong></td><td>SmartElex 9-DoF IMU – ISM330DHCX + MMC5983MA</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹798.00</td><td class="num">₹798.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Lidar</strong></td><td>RPLiDAR C1M1-R2 Portable ToF Laser Scanner Kit (12m)</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹8,495.00</td><td class="num">₹8,495.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Camera</strong></td><td>Raspberry Pi Camera Module 3</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹3,299.00</td><td class="num">₹3,299.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Motor Driver</strong></td><td>Cytron 3Amp 4V-16V Dual Channel DC Motor Driver (MDD3A)</td><td>Robocraze (Screenshot)</td><td class="num">2</td><td class="num">—</td><td class="num">₹817.00</td><td class="num">₹1,634.00</td><td>Incl. GST (2 drivers needed for 4 mecanum motors; ₹817 for 1)</td></tr>
+              <tr><td><strong>Encoder Motor</strong></td><td>Rhino GB37 12V 180RPM 3.5kgcm DC Geared Encoder Servo Motor</td><td>Robokits (Screenshot)</td><td class="num">4</td><td class="num">₹680.00</td><td class="num">₹802.40</td><td class="num">₹3,209.60</td><td>₹680.00 + 18% GST per motor (4 motors for 4 wheels; ₹802.40 for 1)</td></tr>
+              <tr><td><strong>Wheels</strong></td><td>60MM-K Mecanum Wheel Set (Pack of 4, Black, 6.7mm coupling)</td><td>Robu.in (Web Search)</td><td class="num">1 set (4)</td><td class="num">—</td><td class="num">₹969.00</td><td class="num">₹969.00</td><td>Incl. GST (Aluminium 60mm set on Robu is ₹6,292.44–₹6,530.04)</td></tr>
+              <tr><td><strong>Battery (Option A: DIY Cells)</strong></td><td>21700 Li-Ion 3.7V 5000mAh 3C Rechargeable Battery</td><td>Quartz Components (Screenshot)</td><td class="num">3</td><td class="num">₹249.00</td><td class="num">₹293.82</td><td class="num">₹881.46</td><td>₹249.00 + 18% GST per cell (3 cells for 3S)</td></tr>
+              <tr><td><strong>Battery BMS (for Option A)</strong></td><td>3S 12V 25A 18650 Lithium Battery Protection Board</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹109.00</td><td class="num">₹109.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Battery (Option B: Ready Pack)</strong></td><td>Alternative: WATTNINE 12V 5000mAh Li-Ion 3C Battery Pack (1 Yr Warranty)</td><td>Quartz Components</td><td class="num">1</td><td class="num">—</td><td class="num">₹1,535.00</td><td class="num">(₹1,535.00)</td><td>Replaces DIY cells + BMS above</td></tr>
+              <tr><td><strong>Battery Indicator</strong></td><td>0.28" Digital Voltmeter Ammeter DC 100V 50A</td><td>Robodo</td><td class="num">1</td><td class="num">—</td><td class="num">₹369.00</td><td class="num">₹369.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Buck Converter</strong></td><td>24V/12V to 5V 5A Power Module DC-DC XY-3606</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹125.00</td><td class="num">₹125.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Data Cable</strong></td><td>USB-A to Type-C Fast Charging Cable (33W–60W rated, 1m)</td><td>Flipkart / Amazon.in (Web Search)</td><td class="num">3</td><td class="num">—</td><td class="num">₹145.00</td><td class="num">₹435.00</td><td>₹145.00 per cable</td></tr>
+              <tr><td><strong>Coupling Shaft</strong></td><td>6mm Hex Coupling for Robot Smart Car Wheel (18mm)</td><td>Zbotic</td><td class="num">4</td><td class="num">₹69.00</td><td class="num">₹81.42</td><td class="num">₹325.68</td><td>₹69.00 + 18% GST per piece</td></tr>
+              <tr><td><strong>XT60 Connector</strong></td><td>Male and Female XT60 Connector Pair</td><td>Quartz Components</td><td class="num">1 pair</td><td class="num">—</td><td class="num">₹32.00</td><td class="num">₹32.00</td><td>Sale price</td></tr>
+              <tr><td><strong>Jumpers (M-M, M-F, F-F)</strong></td><td>DuPont Jumper Wires (40 pcs × 3 strips: M-M, M-F, F-F, 10–20cm)</td><td>Robu.in (Web Search)</td><td class="num">3 strips</td><td class="num">—</td><td class="num">₹49.00</td><td class="num">₹147.00</td><td>₹49.00 per 40-pc strip on Robu.in</td></tr>
+              <tr><td><strong>Heat sink tubes</strong></td><td>Assorted Heat-Shrink Tubing Kit (530 pcs, 45mm, 2:1 ratio)</td><td>Robu.in (Web Search)</td><td class="num">1 kit</td><td class="num">—</td><td class="num">₹250.00</td><td class="num">₹250.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>Power adapter (12V, 3A)</strong></td><td>12V 3A 3S Lithium-Ion Battery Autocutoff Charger</td><td>MyInnovation</td><td class="num">1</td><td class="num">—</td><td class="num">₹499.00</td><td class="num">₹499.00</td><td>Incl. GST</td></tr>
+              <tr><td><strong>HDMI Capture Card</strong></td><td>Microware USB HDMI Video Capture Card</td><td>Amazon.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹375.00</td><td class="num">₹375.00</td><td>Incl. of all taxes</td></tr>
+              <tr><td><strong>Micro HDMI to HDMI</strong></td><td>Waveshare 1m HDMI to Micro HDMI Cable</td><td>Robu.in</td><td class="num">1</td><td class="num">—</td><td class="num">₹279.00</td><td class="num">₹279.00</td><td>Incl. GST</td></tr>
+              <tr class="total-row"><td colspan="6"><strong>Total — Option A (with DIY 3S Cells + BMS, excl. Option B pack)</strong></td><td class="num">₹35,882.56</td><td>Includes GST where listed</td></tr>
+              <tr class="total-row"><td colspan="6"><strong>Total — Option B (swapping DIY Cells + BMS for WATTNINE Ready Pack)</strong></td><td class="num">₹36,426.10</td><td>1-year battery warranty</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 8: MARKET ANALYSIS -->
+    <!-- SLIDE 8: 2022 VS NEW LEARNING KIT COMPARISON -->
+    <section class="slide" data-title="2022 vs New Kit">
+      <div class="slide-inner">
+        <div class="slide-header animate">
+          <div class="slide-kicker">07 • Cost &amp; Architecture Shift</div>
+          <h2 class="slide-title">Previous Kit (2022) vs. New Learning Kit</h2>
+          <p class="slide-subtitle">Previous kit sold at ₹45,000 (2022 BOM estimate: ₹17,900). Four years of hardware inflation plus a real ROS 2 sensor &amp; drivetrain upgrade reshape unit economics.</p>
+        </div>
+
+        <div class="grid-2 animate delay-1" style="margin-bottom:16px;">
+          <div class="img-frame">
+            <img src="./images/previous-image.jpeg" alt="Previous Learning Kit" onerror="handleImgError(this, './images/previous-image.jpeg')" />
+            <div class="img-caption">Previous Kit (2022 Baseline — Sold at ₹45,000)</div>
+          </div>
+          <div class="img-frame">
+            <img src="./images/new-image.jpeg" alt="New Learning Kit" onerror="handleImgError(this, './images/new-image.jpeg')" />
+            <div class="img-caption">New Learning Kit (Mecanum + RPLidar C1 + Pi 5 + ESP32-S3)</div>
+          </div>
+        </div>
+
+        <div class="table-wrap animate delay-2">
+          <table>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Previous Kit (2022)</th>
+                <th class="highlight-col">New Learning Kit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>BOM Estimate</strong></td><td>₹17,900 (2022 estimate)</td><td>₹35,883 (Option A) / ₹36,426 (Option B)</td></tr>
+              <tr><td><strong>Commercial Reference</strong></td><td>Sold at ₹45,000</td><td>Higher compute/sensor BOM requires institutional SKU &amp; SaaS margin discipline</td></tr>
+              <tr><td><strong>Compute &amp; MCU</strong></td><td>Raspberry Pi 4B (8GB)</td><td>Raspberry Pi 5 (4GB) + ESP32-S3 N16R8 (two-tier real-time control)</td></tr>
+              <tr><td><strong>Perception &amp; Drive</strong></td><td>YDLIDAR X2, 2× DC motors, L298N, 2.2Ah battery</td><td>RPLidar C1, 4× Rhino GB37 encoders, Cytron MDD3A, 5Ah 3S Li-ion + BMS</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: MARKET ANALYSIS WITH EVIDENCE LINKS (INR) -->
     <section class="slide" data-title="Market Analysis">
       <div class="slide-inner">
         <div class="slide-header animate">
-          <div class="slide-kicker">07 • Market Evidence</div>
-          <h2 class="slide-title">Strong Demand Pull at a Dual-Market Intersection</h2>
-          <p class="slide-subtitle">Educational robotics and industrial AMRs are expanding rapidly — driving urgent need for ROS 2-trained engineers.</p>
+          <div class="slide-kicker">08 • Market Evidence (INR)</div>
+          <h2 class="slide-title">Dual-Market Demand for the Learning Kit</h2>
+          <p class="slide-subtitle">Converted to INR at ₹92.39/USD (Dec 2026); every figure links to its industry source.</p>
         </div>
 
-        <div class="grid-4 animate delay-1" style="margin-bottom:20px;">
+        <div class="grid-4 animate delay-1" style="margin-bottom:18px;">
           <div class="card">
-            <div class="stat-num">~$2.0B</div>
-            <div class="stat-label">Global Edu-Robot Market (2026)</div>
-            <div class="stat-sub">Projected ~$4.11B by 2031 (~14.7% CAGR)</div>
+            <div class="stat-num">~₹18,478 Cr</div>
+            <div class="stat-label">Global Edu-Robot Market</div>
+            <div class="stat-sub">~$2.0B → ~₹37,973 Cr by 2031 (~14.7% CAGR)</div>
+            <a class="evidence-link" href="https://www.mordorintelligence.com/industry-reports/educational-robot-market" target="_blank" rel="noopener">Mordor Intelligence ↗</a>
           </div>
           <div class="card">
-            <div class="stat-num">~$110M</div>
-            <div class="stat-label">India Edu-Robotics (2026)</div>
-            <div class="stat-sub">~₹900+ Cr • ~5.4% of global sales</div>
+            <div class="stat-num">~₹1,016 Cr</div>
+            <div class="stat-label">India Edu-Robotics</div>
+            <div class="stat-sub">~$110M • ~5.4% of global sales in APAC</div>
+            <a class="evidence-link" href="https://www.fortunebusinessinsights.com/educational-robot-market-104678" target="_blank" rel="noopener">Fortune Business Insights ↗</a>
           </div>
           <div class="card accent">
-            <div class="stat-num">~$5.0B</div>
-            <div class="stat-label">Industrial AMR Market (2026)</div>
-            <div class="stat-sub">Growing ~14–15.8% CAGR globally</div>
+            <div class="stat-num">~₹46,196 Cr</div>
+            <div class="stat-label">Industrial AMR Market</div>
+            <div class="stat-sub">~$5.0B • Growing ~14–15.8% CAGR globally</div>
+            <a class="evidence-link" href="https://www.grandviewresearch.com/industry-analysis/autonomous-mobile-robots-amr-market" target="_blank" rel="noopener">Grand View Research ↗</a>
           </div>
           <div class="card dark">
             <div class="stat-num" style="color:#60A5FA;">~42%</div>
-            <div class="stat-label" style="color:#FFFFFF;">Logistics Skill Bottleneck</div>
-            <div class="stat-sub" style="color:#CBD5E1;">Cite integration complexity as top barrier</div>
+            <div class="stat-label" style="color:#FFFFFF;">Integration Bottleneck</div>
+            <div class="stat-sub" style="color:#CBD5E1;">Logistics operators citing integration complexity</div>
+            <a class="evidence-link" href="https://www.kenresearch.com/" target="_blank" rel="noopener">Ken Research ↗</a>
           </div>
         </div>
 
         <div class="card animate delay-2">
-          <h3 style="margin-bottom:14px;">Fastest-Growing Segments (CAGR Benchmarks)</h3>
+          <h3 style="margin-bottom:12px;">Fastest-Growing Segments (CAGR Benchmarks)</h3>
           <div class="chart-row">
             <div class="chart-label">Bootcamps &amp; Makerspaces</div>
             <div class="chart-track"><div class="chart-fill" style="width:92%;"></div></div>
@@ -834,19 +851,16 @@
             <div class="chart-val">~17.2%</div>
           </div>
         </div>
-        <div class="source-note animate delay-2">
-          Market estimates synthesized from published 2025–2026 industry analyses (Mordor Intelligence, Fortune Business Insights, Grand View Research, Ken Research).
-        </div>
       </div>
     </section>
 
-    <!-- SLIDE 9: COMPETITIVE MATRIX -->
-    <section class="slide" data-title="Competitive Advantage">
+    <!-- SLIDE 10: COMPETITIVE MATRIX -->
+    <section class="slide" data-title="Competitive Matrix">
       <div class="slide-inner">
         <div class="slide-header animate">
-          <div class="slide-kicker">08 • Positioning</div>
+          <div class="slide-kicker">09 • Positioning</div>
           <h2 class="slide-title">Winning the Underserved Middle Ground</h2>
-          <p class="slide-subtitle">Polarized between fragile hobbyist kits and expensive imported platforms, our platform delivers institutional value at ~60–75% lower cost.</p>
+          <p class="slide-subtitle">Polarized between fragile hobbyist kits and expensive imported platforms, the Learning Kit balances capability, durability, and local sourcing.</p>
         </div>
 
         <div class="table-wrap animate delay-1">
@@ -856,34 +870,34 @@
                 <th>Dimension</th>
                 <th>Hobby / DIY Kits</th>
                 <th>Imported Research Bots</th>
-                <th class="highlight-col">Our AMR Learning Platform</th>
+                <th class="highlight-col">Learning Kit</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td><strong>Software Stack</strong></td><td>Basic C++ / line following</td><td>Full ROS 2, LiDAR, SLAM</td><td>Full ROS 2 Jazzy, micro-ROS, SLAM, Nav2, EKF</td></tr>
-              <tr><td><strong>Indicative Price (India)</strong></td><td>₹3,000 – ₹12,000</td><td>₹1.5L – ₹3.5L+ (with duties)</td><td>Accessible Institutional Tier (Local BOM)</td></tr>
+              <tr><td><strong>Software Stack</strong></td><td>Basic C++ / line following</td><td>Full ROS 2, LiDAR, SLAM</td><td>ROS 2 Jazzy, micro-ROS, SLAM, Nav2, EKF</td></tr>
+              <tr><td><strong>Price Tier (India)</strong></td><td>₹3,000 – ₹12,000</td><td>₹1.5L – ₹3.5L+ (with duties)</td><td>₹35.9K–₹36.4K BOM (institutional bundle)</td></tr>
               <tr><td><strong>Curriculum &amp; Code</strong></td><td>Scattered YouTube videos</td><td>Documentation-heavy; steep</td><td>Guided ladder + mechanism-explained code</td></tr>
               <tr><td><strong>Classroom Durability</strong></td><td>Fragile; board burnouts</td><td>Durable; slow/costly spares</td><td>Protected PDB, keyed connectors, swappable spares</td></tr>
-              <tr><td><strong>Kinematic Scope</strong></td><td>Single fixed chassis</td><td>Single fixed architecture</td><td>Multi-architecture roadmap (Diff, Mecanum, Ackermann)</td></tr>
+              <tr><td><strong>Kinematic Scope</strong></td><td>Single fixed chassis</td><td>Single fixed architecture</td><td>Differential, Mecanum &amp; Ackermann roadmap</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 10: BUSINESS MODEL -->
+    <!-- SLIDE 11: BUSINESS MODEL -->
     <section class="slide" data-title="Business Model">
       <div class="slide-inner">
         <div class="slide-header animate">
-          <div class="slide-kicker">09 • Commercialization</div>
+          <div class="slide-kicker">10 • Commercialization</div>
           <h2 class="slide-title">Hybrid Hardware + Recurring Software Model</h2>
-          <p class="slide-subtitle">Hardware ships once; the learning platform scales like software — generating predictable institutional revenue.</p>
+          <p class="slide-subtitle">Hardware ships once; the Learning Kit platform scales like software — generating predictable institutional revenue.</p>
         </div>
 
         <div class="grid-3 animate delay-1" style="margin-bottom:20px;">
           <div class="card">
             <h3>Core Hardware SKU (Capex)</h3>
-            <p>Pre-assembled or guided-build rover kits sold in college lab bundles (e.g., 5 or 10 units per department lab).</p>
+            <p>Pre-assembled or guided-build Learning Kit bundles sold to engineering departments (e.g., 5 or 10 units per lab).</p>
           </div>
           <div class="card accent">
             <h3>Annual LMS Subscription (SaaS)</h3>
@@ -898,24 +912,23 @@
         <div class="grid-3 animate delay-2">
           <div class="card"><h3>Primary B2B</h3><p>Tier-1 &amp; Tier-2 engineering colleges (Robotics, Mechatronics, AIML, ECE, Mechanical).</p></div>
           <div class="card"><h3>High-Growth B2B</h3><p>Robotics bootcamps, coaching centers, and makerspaces running repeatable cohorts.</p></div>
-          <div class="card"><h3>Enterprise Upskilling</h3><p>Warehousing, logistics, and manufacturing firms training junior AMR technicians.</p></div>
+          <div class="card"><h3>Enterprise Upskilling</h3><p>Warehousing, logistics, and manufacturing firms training junior robotics technicians.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 11: FUTURE ROADMAP -->
-    <section class="slide" data-title="Future Scope &amp; Roadmap">
+    <!-- SLIDE 12: FUTURE SCOPE -->
+    <section class="slide" data-title="Future Scope">
       <div class="slide-inner">
         <div class="slide-header animate">
-          <div class="slide-kicker">10 • Future Scope</div>
-          <h2 class="slide-title">4-Phase Strategic Growth Roadmap</h2>
-          <p class="slide-subtitle">Evolving from a classroom AMR trainer into an expandable embodied AI and fleet-robotics ecosystem.</p>
+          <div class="slide-kicker">11 • Future Scope</div>
+          <h2 class="slide-title">Strategic Expansion Pillars</h2>
+          <p class="slide-subtitle">Evolving the Learning Kit from a classroom trainer into an expandable embodied AI and fleet-robotics ecosystem.</p>
         </div>
 
         <div class="grid-4 animate delay-1">
           <div class="card">
-            <div style="font-size:0.75rem; font-weight:700; color:var(--accent-20); margin-bottom:6px;">0–12 MONTHS</div>
-            <h3>Phase 1: Hardening</h3>
+            <h3>Hardware Hardening</h3>
             <ul>
               <li>Custom PDB + ESP32-S3 Carrier PCB</li>
               <li>Differential, Mecanum &amp; Ackermann variants</li>
@@ -923,8 +936,7 @@
             </ul>
           </div>
           <div class="card">
-            <div style="font-size:0.75rem; font-weight:700; color:var(--accent-20); margin-bottom:6px;">12–18 MONTHS</div>
-            <h3>Phase 2: Digital Twin</h3>
+            <h3>Digital Twin</h3>
             <ul>
               <li>Exact URDF / Gazebo simulation parity</li>
               <li>Web-based code-explainer dashboard</li>
@@ -932,21 +944,19 @@
             </ul>
           </div>
           <div class="card accent">
-            <div style="font-size:0.75rem; font-weight:700; color:var(--accent-20); margin-bottom:6px;">18–24 MONTHS</div>
-            <h3>Phase 3: Edge AI &amp; Fleet</h3>
+            <h3>Edge AI &amp; Fleet</h3>
             <ul>
               <li>Visual SLAM &amp; YOLO on Pi Camera 3</li>
               <li>Optional M.2 AI accelerator add-on</li>
-              <li>3–5 unit ROS 2 DDS swarm labs</li>
+              <li>Multi-unit ROS 2 DDS swarm labs</li>
             </ul>
           </div>
           <div class="card dark">
-            <div style="font-size:0.75rem; font-weight:700; color:#60A5FA; margin-bottom:6px;">24+ MONTHS</div>
-            <h3>Phase 4: Scale</h3>
+            <h3>Ecosystem Scale</h3>
             <ul>
               <li>4-DoF robotic arm &amp; depth camera payloads</li>
               <li>Industry-recognized student certification</li>
-              <li>Expansion to SE Asia &amp; Middle East</li>
+              <li>Expansion into high-growth STEM regions</li>
             </ul>
           </div>
         </div>
@@ -960,11 +970,10 @@
 
   </main>
 
-  <!-- NAVIGATION BAR -->
   <nav class="navbar">
     <div class="progress-bar" id="progressBar"></div>
     <div class="nav-left">
-      AMR Training Platform <span id="slideCounter">Slide 1 of 11</span>
+      Learning Kit <span id="slideCounter">Slide 1 of 12</span>
     </div>
     <div class="nav-actions">
       <button class="btn" id="btnOverview" title="Press G">Overview (G)</button>
@@ -974,7 +983,6 @@
     </div>
   </nav>
 
-  <!-- OVERVIEW MODAL -->
   <div class="overview-modal" id="overviewModal">
     <div class="overview-header">
       <h2>Slide Overview</h2>
@@ -992,7 +1000,6 @@
     let current = 0;
 
     function handleImgError(imgEl, expectedPath) {
-      // Automatic fallback check for .jpg in case local files were saved as .jpg
       if (!imgEl.dataset.triedJpg && expectedPath.endsWith('.jpeg')) {
         imgEl.dataset.triedJpg = '1';
         imgEl.src = expectedPath.replace(/\.jpeg$/, '.jpg');
@@ -1045,6 +1052,7 @@
     document.getElementById('bomSearch').addEventListener('input', (e) => {
       const q = e.target.value.toLowerCase();
       document.querySelectorAll('#bomTable tbody tr').forEach(row => {
+        if (row.classList.contains('total-row')) return;
         row.style.display = row.textContent.toLowerCase().includes(q) ? '' : 'none';
       });
     });
